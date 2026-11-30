@@ -1,11 +1,473 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="description" content="Discover unforgettable journeys with Maria Travellers.">
+    <title>Maria Travellers | Explore Beyond</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="home.css">
 </head>
 <body>
-    this maria travellers
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <nav class="navbar container">
+            <a href="#home" class="brand">
+                <span class="brand-mark">✦</span>
+                maria<span>travellers</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-links" id="navLinks">
+                <a class="active" href="#home">Home</a>
+                <a href="#destinations">Destinations</a>
+                <a href="#packages">Packages</a>
+                <a href="#about">About Us</a>
+                <a href="#contact">Contact</a>
+                <a href="#search" class="nav-cta">
+                    Plan a trip <span>↗</span>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+            <div class="hero-overlay"></div>
+
+            <div class="container hero-content">
+                <p class="eyebrow light">YOUR JOURNEY BEGINS HERE</p>
+
+                <h1>
+                    Discover places<br>
+                    you'll <em>never forget.</em>
+                </h1>
+
+                <p class="hero-copy">
+                    From hidden escapes to iconic destinations,
+                    let's make your next journey extraordinary.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#destinations" class="button button-primary">
+                        Explore destinations <span>↗</span>
+                    </a>
+
+                    <a href="#about" class="text-link">
+                        Discover our story <span>→</span>
+                    </a>
+                </div>
+
+                <div class="hero-note">
+                    <span class="note-line"></span>
+                    COLLECT MOMENTS, NOT THINGS
+                </div>
+            </div>
+
+            <div class="hero-counter">
+                <strong>01</strong>
+                <span>/ 04</span>
+                <i></i>
+                EXPLORE THE WORLD
+            </div>
+        </section>
+
+        <!-- SEARCH DESTINATION -->
+        <section class="search-wrap container" id="search">
+
+            <form class="search-panel" id="searchForm">
+
+                <div class="search-heading">
+                    <span class="search-icon">⌕</span>
+                    <div>
+                        <strong>Find your next escape</strong>
+                        <small>Where would you like to go?</small>
+                    </div>
+                </div>
+
+                <label class="search-field">
+                    <span>DESTINATION</span>
+                    <input
+                        type="text"
+                        id="destinationInput"
+                        placeholder="e.g. Bali, Indonesia"
+                        required
+                    >
+                </label>
+
+                <label class="search-field">
+                    <span>TRAVEL DATE</span>
+                    <input type="date" id="dateInput">
+                </label>
+
+                <label class="search-field">
+                    <span>TRAVELERS</span>
+                    <select id="travelerInput">
+                        <option>1 Traveler</option>
+                        <option selected>2 Travelers</option>
+                        <option>3 Travelers</option>
+                        <option>4 Travelers</option>
+                        <option>5+ Travelers</option>
+                    </select>
+                </label>
+
+                <button class="button search-button" type="submit">
+                    Search trips <span>→</span>
+                </button>
+
+            </form>
+
+            <p class="search-message" id="searchMessage"></p>
+        </section>
+
+        <!-- FEATURED DESTINATIONS -->
+        <section class="section container" id="destinations">
+
+            <div class="section-top">
+                <div>
+                    <p class="eyebrow">THE WORLD IS WAITING</p>
+                    <h2>Explore our <em>destinations</em></h2>
+                </div>
+
+                <a href="#packages" class="view-link">
+                    View all destinations <span>↗</span>
+                </a>
+            </div>
+
+            <p class="section-intro">
+                Find your kind of adventure, from sun-soaked
+                coastlines to cities full of stories.
+            </p>
+
+            <div class="destination-grid">
+
+                <article class="destination-card destination-large">
+                    <img
+                        src="https://images.unsplash.com/photo-1530789253388-582c481c54b0?auto=format&fit=crop&w=1000&q=85"
+                        alt="Tropical island"
+                    >
+
+                    <div class="card-shade"></div>
+
+                    <div class="destination-info">
+                        <span>INDONESIA</span>
+                        <h3>Bali Escape</h3>
+                        <p>Beaches · Culture · Nature</p>
+                    </div>
+
+                    <span class="card-arrow">↗</span>
+                </article>
+
+                <article class="destination-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=800&q=85"
+                        alt="Amalfi Coast Italy"
+                    >
+
+                    <div class="card-shade"></div>
+
+                    <div class="destination-info">
+                        <span>ITALY</span>
+                        <h3>Amalfi Coast</h3>
+                        <p>Coastline · Food · Romance</p>
+                    </div>
+
+                    <span class="card-arrow">↗</span>
+                </article>
+
+                <article class="destination-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=85"
+                        alt="Mountain landscape"
+                    >
+
+                    <div class="card-shade"></div>
+
+                    <div class="destination-info">
+                        <span>SWITZERLAND</span>
+                        <h3>Swiss Alps</h3>
+                        <p>Mountains · Adventure · Views</p>
+                    </div>
+
+                    <span class="card-arrow">↗</span>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ABOUT / STATISTICS -->
+        <section class="stats-strip" id="about">
+            <div class="container stats-inner">
+
+                <div class="stats-copy">
+                    <p class="eyebrow light">TRAVEL WITH CONFIDENCE</p>
+                    <h2>
+                        More than a trip.<br>
+                        <em>A story to tell.</em>
+                    </h2>
+                </div>
+
+                <div class="stat">
+                    <strong>25<span>+</span></strong>
+                    <small>Curated destinations</small>
+                </div>
+
+                <div class="stat">
+                    <strong>1.2k<span>+</span></strong>
+                    <small>Happy travelers</small>
+                </div>
+
+                <div class="stat">
+                    <strong>98<span>%</span></strong>
+                    <small>Happy experiences</small>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- TRAVEL PACKAGES -->
+        <section class="section container" id="packages">
+
+            <div class="section-top">
+                <div>
+                    <p class="eyebrow">MADE FOR YOUR NEXT STORY</p>
+                    <h2>Popular <em>getaways</em></h2>
+                </div>
+
+                <a href="#contact" class="view-link">
+                    Explore all trips <span>↗</span>
+                </a>
+            </div>
+
+            <div class="package-grid">
+
+                <article class="package-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1540202404-a2f29016b523?auto=format&fit=crop&w=900&q=85"
+                        alt="Maldives Island"
+                    >
+
+                    <div class="package-body">
+                        <div class="package-meta">
+                            <span>5 DAYS / 4 NIGHTS</span>
+                            <span>✦ 4.9</span>
+                        </div>
+
+                        <h3>Maldives Island Retreat</h3>
+                        <p>
+                            Crystal-clear waters and a slower
+                            kind of luxury.
+                        </p>
+
+                        <div class="package-bottom">
+                            <strong>From $899 <small>/ person</small></strong>
+                            <a href="#contact">↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="package-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?auto=format&fit=crop&w=900&q=85"
+                        alt="Venice Italy"
+                    >
+
+                    <div class="package-body">
+                        <div class="package-meta">
+                            <span>6 DAYS / 5 NIGHTS</span>
+                            <span>✦ 4.8</span>
+                        </div>
+
+                        <h3>Romantic Italy</h3>
+                        <p>
+                            Wander charming streets and savor
+                            la dolce vita.
+                        </p>
+
+                        <div class="package-bottom">
+                            <strong>From $1,199 <small>/ person</small></strong>
+                            <a href="#contact">↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="package-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=85"
+                        alt="Snowy mountains"
+                    >
+
+                    <div class="package-body">
+                        <div class="package-meta">
+                            <span>7 DAYS / 6 NIGHTS</span>
+                            <span>✦ 4.9</span>
+                        </div>
+
+                        <h3>Alpine Adventure</h3>
+                        <p>
+                            Fresh mountain air, scenic trails
+                            and unforgettable views.
+                        </p>
+
+                        <div class="package-bottom">
+                            <strong>From $1,050 <small>/ person</small></strong>
+                            <a href="#contact">↗</a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- TESTIMONIAL -->
+        <section class="testimonial">
+            <div class="container testimonial-inner">
+
+                <p class="eyebrow light">TRAVELERS' STORIES</p>
+
+                <div class="quote-mark">“</div>
+
+                <blockquote>
+                    Every detail felt thoughtful. We came home
+                    with a camera full of memories and plans
+                    for our next trip.
+                </blockquote>
+
+                <div class="reviewer">
+                    <span class="avatar">S</span>
+
+                    <div>
+                        <strong>Sarah Mitchell</strong>
+                        <small>TRAVELED TO BALI</small>
+                    </div>
+                </div>
+
+                <div class="review-dots">
+                    <span class="selected"></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- NEWSLETTER -->
+        <section class="newsletter container" id="contact">
+
+            <div>
+                <p class="eyebrow">A LITTLE INSPIRATION</p>
+
+                <h2>
+                    Let the world<br>
+                    <em>come to you.</em>
+                </h2>
+
+                <p>
+                    Get travel inspiration, special offers and
+                    stories from faraway places.
+                </p>
+            </div>
+
+            <form class="newsletter-form" id="newsletterForm">
+
+                <label for="emailInput">YOUR EMAIL ADDRESS</label>
+
+                <div class="email-row">
+                    <input
+                        type="email"
+                        id="emailInput"
+                        placeholder="you@example.com"
+                        required
+                    >
+
+                    <button type="submit" aria-label="Subscribe">
+                        →
+                    </button>
+                </div>
+
+                <small id="newsletterMessage">
+                    By subscribing, you agree to receive
+                    occasional travel updates.
+                </small>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container footer-main">
+
+            <div class="footer-brand">
+                <a href="#home" class="brand brand-light">
+                    <span class="brand-mark">✦</span>
+                    maria<span>travellers</span>
+                </a>
+
+                <p>
+                    Thoughtful journeys. Beautiful places.<br>
+                    Memories that stay with you.
+                </p>
+            </div>
+
+            <div class="footer-column">
+                <strong>EXPLORE</strong>
+                <a href="#destinations">Destinations</a>
+                <a href="#packages">Travel packages</a>
+                <a href="#about">About us</a>
+            </div>
+
+            <div class="footer-column">
+                <strong>GET IN TOUCH</strong>
+                <a href="mailto:hello@mariatravellers.com">
+                    hello@mariatravellers.com
+                </a>
+                <a href="#contact">Contact us</a>
+                <a href="#contact">Plan your trip</a>
+            </div>
+
+            <div class="footer-social">
+                <strong>FOLLOW THE JOURNEY</strong>
+
+                <div>
+                    <a href="#" aria-label="Instagram">ig</a>
+                    <a href="#" aria-label="Facebook">f</a>
+                    <a href="#" aria-label="Pinterest">p</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="container footer-bottom">
+            <span>
+                © <span id="year"></span> Maria Travellers.
+                All rights reserved.
+            </span>
+
+            <span>MADE FOR THE LOVE OF TRAVEL ✦</span>
+        </div>
+
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="home.js"></script>
 </body>
 </html>
