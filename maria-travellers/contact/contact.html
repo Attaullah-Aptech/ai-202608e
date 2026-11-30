@@ -1,0 +1,452 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Maria Travellers and request your next journey.">
+
+  <title>Contact Us | Maria Travellers</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="contact.css">
+  <script src="contact.js" defer></script>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+
+    <a class="brand" href="#" aria-label="Maria Travellers home">
+      <span class="brand-mark">MT</span>
+
+      <span class="brand-name">
+        Maria <strong>Travellers</strong>
+      </span>
+    </a>
+
+    <nav class="header-nav">
+      <a href="#contact-details">Contact</a>
+
+      <a class="nav-cta" href="#booking">
+        Plan a trip <span>↗</span>
+      </a>
+    </nav>
+
+  </header>
+
+  <main>
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+      <div class="hero-content">
+
+        <p class="eyebrow">
+          <span></span>
+          YOUR JOURNEY STARTS HERE
+        </p>
+
+        <h1>
+          Let’s make your<br>
+          <em>next trip</em> unforgettable.
+        </h1>
+
+        <p class="hero-copy">
+          Tell us where you want to go.
+          Our travel team will help you turn your plans
+          into a journey worth remembering.
+        </p>
+
+        <a class="hero-link" href="#booking">
+          Start planning <span>↓</span>
+        </a>
+
+      </div>
+
+      <div class="hero-note">
+        <span>01</span>
+        Thoughtful journeys. Beautiful memories.
+      </div>
+
+    </section>
+
+    <!-- Contact and Booking Section -->
+    <section class="contact-section" id="contact-details">
+
+      <!-- Contact Information -->
+      <div class="section-intro">
+
+        <p class="eyebrow dark">
+          <span></span>
+          GET IN TOUCH
+        </p>
+
+        <h2>
+          We’re here to<br>
+          <em>help you explore.</em>
+        </h2>
+
+        <p>
+          Questions about a destination, a booking,
+          or a custom trip? Send us a message and
+          we’ll be happy to help.
+        </p>
+
+        <div class="contact-cards">
+
+          <a class="contact-card"
+             href="mailto:hello@mariatravellers.com">
+
+            <span class="contact-icon">✉</span>
+
+            <span>
+              <small>EMAIL US</small>
+              <strong>hello@mariatravellers.com</strong>
+            </span>
+
+            <span class="card-arrow">↗</span>
+
+          </a>
+
+          <a class="contact-card"
+             href="https://wa.me/923001234567"
+             target="_blank"
+             rel="noopener noreferrer"
+             id="whatsappContact">
+
+            <span class="contact-icon whatsapp-icon">✆</span>
+
+            <span>
+              <small>CHAT ON WHATSAPP</small>
+              <strong>Message our travel team</strong>
+            </span>
+
+            <span class="card-arrow">↗</span>
+
+          </a>
+
+        </div>
+
+        <p class="contact-footnote">
+          Replace the sample email and WhatsApp number
+          with your agency’s actual contact details.
+        </p>
+
+      </div>
+
+      <!-- Travel Booking Form -->
+      <div class="booking-panel" id="booking">
+
+        <div class="form-heading">
+
+          <div>
+            <p class="eyebrow dark">
+              <span></span>
+              TRAVEL REQUEST
+            </p>
+
+            <h2>
+              Plan your <em>escape.</em>
+            </h2>
+          </div>
+
+          <span class="form-step">
+            01 <i>/</i> 01
+          </span>
+
+        </div>
+
+        <p class="form-subtitle">
+          Share a few details and we’ll get back
+          to you with the next steps.
+        </p>
+
+        <form id="travelForm" novalidate>
+
+          <div class="form-grid">
+
+            <!-- Full Name -->
+            <div class="field">
+
+              <label for="fullName">
+                Full name <span>*</span>
+              </label>
+
+              <input
+                id="fullName"
+                name="fullName"
+                type="text"
+                placeholder="e.g. Ayan Khan"
+                autocomplete="name"
+                required
+                minlength="2"
+                maxlength="70"
+              >
+
+              <small class="error" id="fullNameError"></small>
+
+            </div>
+
+            <!-- Email -->
+            <div class="field">
+
+              <label for="email">
+                Email address <span>*</span>
+              </label>
+
+              <input
+                id="email"
+                name="email"
+                type="email"
+                placeholder="you@example.com"
+                autocomplete="email"
+                required
+              >
+
+              <small class="error" id="emailError"></small>
+
+            </div>
+
+            <!-- Phone -->
+            <div class="field">
+
+              <label for="phone">
+                Phone / WhatsApp <span>*</span>
+              </label>
+
+              <input
+                id="phone"
+                name="phone"
+                type="tel"
+                placeholder="+92 300 1234567"
+                autocomplete="tel"
+                required
+              >
+
+              <small class="error" id="phoneError"></small>
+
+            </div>
+
+            <!-- Destination -->
+            <div class="field">
+
+              <label for="destination">
+                Destination <span>*</span>
+              </label>
+
+              <input
+                id="destination"
+                name="destination"
+                type="text"
+                placeholder="Where would you like to go?"
+                required
+                maxlength="100"
+              >
+
+              <small class="error" id="destinationError"></small>
+
+            </div>
+
+            <!-- Departure Date -->
+            <div class="field">
+
+              <label for="departure">
+                Departure date <span>*</span>
+              </label>
+
+              <input
+                id="departure"
+                name="departure"
+                type="date"
+                required
+              >
+
+              <small class="error" id="departureError"></small>
+
+            </div>
+
+            <!-- Return Date -->
+            <div class="field">
+
+              <label for="returnDate">
+                Return date <span>*</span>
+              </label>
+
+              <input
+                id="returnDate"
+                name="returnDate"
+                type="date"
+                required
+              >
+
+              <small class="error" id="returnDateError"></small>
+
+            </div>
+
+            <!-- Travellers -->
+            <div class="field full-width">
+
+              <label for="travellers">
+                Number of travellers <span>*</span>
+              </label>
+
+              <select
+                id="travellers"
+                name="travellers"
+                required
+              >
+
+                <option value="">Select travellers</option>
+                <option value="1">1 traveller</option>
+                <option value="2">2 travellers</option>
+                <option value="3">3 travellers</option>
+                <option value="4">4 travellers</option>
+                <option value="5">5 travellers</option>
+                <option value="6">6 travellers</option>
+                <option value="7">7 travellers</option>
+                <option value="8">8 travellers</option>
+                <option value="9">9 travellers</option>
+                <option value="10+">10+ travellers</option>
+
+              </select>
+
+              <small class="error" id="travellersError"></small>
+
+            </div>
+
+            <!-- Additional Message -->
+            <div class="field full-width">
+
+              <label for="message">
+                Anything else we should know?
+                <span class="optional">(optional)</span>
+              </label>
+
+              <textarea
+                id="message"
+                name="message"
+                rows="3"
+                maxlength="500"
+                placeholder="Trip preferences, hotel needs, or special requests…"
+              ></textarea>
+
+            </div>
+
+          </div>
+
+          <!-- Submit -->
+          <div class="form-bottom">
+
+            <p>
+              <span class="secure-dot"></span>
+              Your details are used to respond to your travel request.
+            </p>
+
+            <button type="submit" class="submit-button">
+              Send travel request <span>↗</span>
+            </button>
+
+          </div>
+
+          <p
+            class="form-status"
+            id="formStatus"
+            role="status"
+            aria-live="polite"
+          ></p>
+
+        </form>
+
+      </div>
+
+    </section>
+
+    <!-- Google Maps Section -->
+    <section class="map-section">
+
+      <div class="map-copy">
+
+        <p class="eyebrow dark">
+          <span></span>
+          FIND US
+        </p>
+
+        <h2>
+          Let’s talk about<br>
+          <em>your next destination.</em>
+        </h2>
+
+        <p>
+          We’re ready to help you plan
+          your next adventure.
+        </p>
+
+        <a
+          class="text-link"
+          href="https://www.google.com/maps/search/?api=1&query=Karachi%2C+Pakistan"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Open Google Maps <span>↗</span>
+        </a>
+
+      </div>
+
+      <div class="map-frame">
+
+        <iframe
+          title="Map of Karachi, Pakistan"
+          src="https://www.google.com/maps?q=Karachi%2C%20Pakistan&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen>
+        </iframe>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+
+    <a class="brand footer-brand" href="#">
+
+      <span class="brand-mark">MT</span>
+
+      <span class="brand-name">
+        Maria <strong>Travellers</strong>
+      </span>
+
+    </a>
+
+    <p>
+      Made for the moments you’ll remember.
+    </p>
+
+    <span class="copyright">
+      © <span id="year"></span> Maria Travellers
+    </span>
+
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a
+    class="floating-whatsapp"
+    href="https://wa.me/923001234567"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Contact Maria Travellers on WhatsApp"
+  >
+    <span>✆</span> WhatsApp
+  </a>
+
+</body>
+</html>
