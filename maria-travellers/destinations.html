@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wanderly | Explore Destinations</title>
+  <link rel="stylesheet" href="destinations.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="#" class="logo">✦ Wanderly<span>.</span></a>
+  <nav>
+    <a href="#discover">Discover</a>
+    <a href="#pakistan">Pakistan</a>
+    <a href="#international">International</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <p>DISCOVER THE WORLD</p>
+    <h1>Explore The <em>Beautiful</em><br>World</h1>
+    <p class="hero-text">
+      Discover amazing destinations, beautiful landscapes
+      and unforgettable travel experiences.
+    </p>
+    <a href="#discover" class="hero-btn">Explore Destinations ↓</a>
+  </div>
+</section>
+
+<main class="container" id="discover">
+
+  <div class="section-heading">
+    <p>YOUR NEXT ADVENTURE</p>
+    <h2>Popular <em>Destinations</em></h2>
+  </div>
+
+  <div class="search-box">
+    <input type="search" id="destinationSearch"
+      placeholder="Search destination...">
+  </div>
+
+  <div class="filters">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="pakistan">Pakistan</button>
+    <button class="filter-btn" data-filter="international">International</button>
+    <button class="filter-btn" data-filter="mountains">Mountains</button>
+    <button class="filter-btn" data-filter="city">Cities</button>
+    <button class="filter-btn" data-filter="beach">Beaches</button>
+  </div>
+
+  <div class="destination-grid" id="destinationGrid"></div>
+
+  <div class="empty-state" id="emptyState" hidden>
+    <h3>No destinations found!</h3>
+    <p>Try searching another destination.</p>
+    <button id="resetSearch">Reset Search</button>
+  </div>
+
+</main>
+
+<section class="pakistan-banner" id="pakistan">
+  <div>
+    <p>EXPLORE OUR HOMELAND</p>
+    <h2>Discover The Beauty<br>Of Pakistan</h2>
+    <p>From Hunza's mountains to the beautiful valleys of Swat.</p>
+    <button id="pakistanExplore">Explore Pakistan ↗</button>
+  </div>
+</section>
+
+<section class="closing" id="international">
+  <p>YOUR JOURNEY STARTS HERE</p>
+  <h2>The World Is <em>Waiting!</em></h2>
+  <a href="#discover">Explore Now →</a>
+</section>
+
+<footer>
+  <h2>✦ Wanderly.</h2>
+  <p>Explore More. Experience More. © 2026</p>
+</footer>
+
+<!-- Destination Details Modal -->
+<div class="modal" id="destinationModal">
+  <div class="modal-overlay" data-close></div>
+
+  <div class="modal-content">
+    <button class="modal-close" data-close>×</button>
+    <img id="modalImage" src="" alt="Destination">
+    <div class="modal-info">
+      <p id="modalRegion"></p>
+      <h2 id="modalTitle"></h2>
+      <p id="modalDescription"></p>
+
+      <div class="modal-facts">
+        <p><strong>Best Time:</strong> <span id="modalSeason"></span></p>
+        <p><strong>Experience:</strong> <span id="modalType"></span></p>
+      </div>
+
+      <button class="modal-done" data-close>Close Details</button>
+    </div>
+  </div>
+</div>
+
+<script src="destinations.js"></script>
+</body>
+</html>
