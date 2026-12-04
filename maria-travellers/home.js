@@ -113,3 +113,5 @@ newsletterForm.addEventListener("submit", (event) => {
     email.value = "";
 
 });
+
+// this is comment in js 
